@@ -1,0 +1,115 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "unknownError": "An unknown error occurred",
+    "noEmail": "No email field in current row",
+    "selectRow": "Please select a data row",
+    "loadingError": "Error loading data",
+    "selectRowPlaceholder": "Please select a data row"
+  },
+  "navbar": {
+    "to": "To",
+    "selectEmail": "Please select a row with email",
+    "row": "Row",
+    "prevRecord": "Previous record",
+    "nextRecord": "Next record"
+  },
+  "email": {
+    "subject": "Subject",
+    "subjectPlaceholder": "Enter email subject",
+    "contentPlaceholder": "Write your email content here...",
+    "send": "Send Email",
+    "sending": "Sending...",
+    "sent": "Sent",
+    "failed": "Failed",
+    "noRecipient": "Please select a recipient first",
+    "noSubject": "Please enter email subject",
+    "noContent": "Please enter email content",
+    "configRequired": "Please configure email settings first",
+    "sendSuccess": "Email sent successfully",
+    "sendFailed": "Failed to send email",
+    "template": "Template",
+    "selectTemplate": "Select Template",
+    "customTemplate": "Custom",
+    "templateCustomized": "Customized",
+    "resetTemplate": "Reset to default template",
+    "newCustomTemplate": "New Custom Template",
+    "saveCustomTemplate": "Save Template",
+    "templateName": "Template Name",
+    "templateNamePlaceholder": "Enter template name",
+    "templateSaved": "Template saved",
+    "templateSaveFailed": "Failed to save",
+    "deleteTemplate": "Delete Template",
+    "confirmDeleteTemplate": "Are you sure you want to delete this template?",
+    "noCustomTemplates": "No custom templates",
+    "createFirstTemplate": "Create your first custom template"
+  },
+  "templates": {
+    "interview": {
+      "name": "Interview Invitation",
+      "subject": "[Interview Invitation] Company Name - Position",
+      "content": "<p>Dear {{name}},</p><p><br></p><p>Thank you for your interest in our company. After carefully reviewing your resume, we believe your background and skills are an excellent match for our current opening. We would like to invite you for an interview.</p><p><br></p><p><b>Interview Details:</b></p><ul><li>Position: [Position Name]</li><li>Date & Time: [Date and Time]</li><li>Location: [Address/Online Meeting Link]</li><li>Format: [In-person/Video Interview]</li><li>Interviewer: [Interviewer Name and Title]</li></ul><p><br></p><p><b>Please Prepare:</b></p><ul><li>Valid ID</li><li>Portfolio or project materials (if applicable)</li><li>Questions about the company and role</li></ul><p><br></p><p>Please reply to confirm your attendance. If you need to reschedule, please contact us in advance.</p><p><br></p><p>We look forward to meeting you!</p><p><br></p><p>Best regards,</p><p>[Your Name]</p><p>[Company Name] HR Department</p><p>[Contact Number]</p>"
+    },
+    "offer": {
+      "name": "Job Offer",
+      "subject": "[Job Offer] Congratulations! - Company Name",
+      "content": "<p>Dear {{name}},</p><p><br></p><p>We are pleased to inform you that after our comprehensive evaluation, you have successfully passed the interview! We sincerely invite you to join our team.</p><p><br></p><p><b>Offer Details:</b></p><ul><li>Position: [Position Name]</li><li>Start Date: [Start Date]</li><li>Work Location: [Work Address]</li><li>Compensation: [Salary Information]</li></ul><p><br></p><p><b>Documents Required:</b></p><ul><li>Original and copy of ID</li><li>Original and copy of degree certificate</li><li>Resignation certificate (if applicable)</li><li>Passport photos</li></ul><p><br></p><p>Please reply within 3 business days to confirm your acceptance. If you have any questions, please feel free to contact us.</p><p><br></p><p>We look forward to having you on our team!</p><p><br></p><p>Best regards,</p><p>[Your Name]</p><p>[Company Name] HR Department</p><p>[Contact Number]</p>"
+    },
+    "rejection": {
+      "name": "Rejection Notice",
+      "subject": "[Thank You] Regarding Your Application - Company Name",
+      "content": "<p>Dear {{name}},</p><p><br></p><p>Thank you for your interest in our position and for the enthusiasm and professionalism you demonstrated during the interview process.</p><p><br></p><p>After careful consideration, we regret to inform you that this position may not be the best fit for your background and career development at this time. This decision is not a reflection of your abilities, but rather based on overall position fit considerations.</p><p><br></p><p>We will keep your resume in our talent pool and will contact you first if other suitable opportunities arise.</p><p><br></p><p>Thank you again for your time and interest. We wish you all the best in your future career endeavors!</p><p><br></p><p>Best regards,</p><p>[Your Name]</p><p>[Company Name] HR Department</p>"
+    }
+  },
+  "emailConfig": {
+    "title": "Email Configuration",
+    "smtpServer": "SMTP Server",
+    "smtpServerPlaceholder": "e.g. smtp.gmail.com",
+    "smtpPort": "Port",
+    "smtpPortPlaceholder": "e.g. 587",
+    "email": "Sender Email",
+    "emailPlaceholder": "your-email@example.com",
+    "password": "Password/App Password",
+    "passwordPlaceholder": "Enter password or app password",
+    "senderName": "Sender Name",
+    "senderNamePlaceholder": "Display name (optional)",
+    "save": "Save Configuration",
+    "cancel": "Cancel",
+    "saved": "Configuration saved",
+    "testConnection": "Test Connection",
+    "testing": "Testing...",
+    "testSuccess": "Connection successful",
+    "testFailed": "Connection failed",
+    "config": "Config",
+    "configured": "Configured",
+    "notConfigured": "Not configured"
+  },
+  "editor": {
+    "placeholder": "Start writing your email...",
+    "bold": "Bold",
+    "italic": "Italic",
+    "underline": "Underline",
+    "strikethrough": "Strikethrough",
+    "alignLeft": "Align left",
+    "alignCenter": "Align center",
+    "alignRight": "Align right",
+    "link": "Insert link",
+    "unorderedList": "Unordered List",
+    "orderedList": "Ordered List"
+  },
+  "sponsor": {
+    "officialDocs": "Official Group",
+    "viewDocs": "Join official group"
+  },
+  "errors": {
+    "getRowData": "Error getting row data",
+    "getEmailField": "Failed to get email field",
+    "getFieldName": "Error getting field name",
+    "getRecordIds": "Failed to get record IDs",
+    "noSelectedRow": "No row selected",
+    "sendEmailFailed": "Failed to send email",
+    "invalidEmail": "Invalid email address",
+    "configSaveFailed": "Failed to save configuration"
+  }
+}

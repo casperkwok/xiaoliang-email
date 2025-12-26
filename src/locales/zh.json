@@ -1,0 +1,115 @@
+{
+  "common": {
+    "loading": "正在加载...",
+    "error": "错误",
+    "unknownError": "出现了未知错误",
+    "noEmail": "当前行没有邮箱字段",
+    "selectRow": "请选择一行数据",
+    "loadingError": "加载时出错",
+    "selectRowPlaceholder": "请选择数据行"
+  },
+  "navbar": {
+    "to": "收件人",
+    "selectEmail": "请选择包含邮箱的行",
+    "row": "行",
+    "prevRecord": "上一条记录",
+    "nextRecord": "下一条记录"
+  },
+  "email": {
+    "subject": "主题",
+    "subjectPlaceholder": "请输入邮件主题",
+    "contentPlaceholder": "在此输入邮件内容...",
+    "send": "发送邮件",
+    "sending": "发送中...",
+    "sent": "已发送",
+    "failed": "发送失败",
+    "noRecipient": "请先选择收件人",
+    "noSubject": "请输入邮件主题",
+    "noContent": "请输入邮件内容",
+    "configRequired": "请先配置邮箱",
+    "sendSuccess": "邮件发送成功",
+    "sendFailed": "邮件发送失败",
+    "template": "模板",
+    "selectTemplate": "选择模板",
+    "customTemplate": "自定义",
+    "templateCustomized": "已自定义",
+    "resetTemplate": "重置为默认模板",
+    "newCustomTemplate": "新建自定义模板",
+    "saveCustomTemplate": "保存模板",
+    "templateName": "模板名称",
+    "templateNamePlaceholder": "请输入模板名称",
+    "templateSaved": "模板已保存",
+    "templateSaveFailed": "保存失败",
+    "deleteTemplate": "删除模板",
+    "confirmDeleteTemplate": "确定要删除此模板吗？",
+    "noCustomTemplates": "暂无自定义模板",
+    "createFirstTemplate": "创建第一个自定义模板"
+  },
+  "templates": {
+    "interview": {
+      "name": "面试邀请",
+      "subject": "【面试邀请】XX公司 - XX岗位",
+      "content": "<p>{{name}}，您好！</p><p><br></p><p>感谢您对我司的关注与支持。经过对您简历的认真审核，我们认为您的背景和技能与我们目前开放的职位非常匹配，现诚挚邀请您参加面试。</p><p><br></p><p><b>面试详情：</b></p><ul><li>职位名称：[请填写职位名称]</li><li>面试时间：[请填写具体日期和时间]</li><li>面试地点：[请填写面试地址/线上会议链接]</li><li>面试形式：[现场面试/视频面试]</li><li>面试官：[请填写面试官姓名及职位]</li></ul><p><br></p><p><b>请您准备：</b></p><ul><li>个人身份证件</li><li>相关作品集或项目资料（如适用）</li><li>对公司及岗位的了解</li></ul><p><br></p><p>如您确认参加，请回复此邮件告知。如需调整面试时间，请提前与我们联系。</p><p><br></p><p>期待与您的会面！</p><p><br></p><p>祝好，</p><p>[您的姓名]</p><p>[公司名称] 人力资源部</p><p>[联系电话]</p>"
+    },
+    "offer": {
+      "name": "录用通知",
+      "subject": "【录用通知】恭喜您通过面试 - XX公司",
+      "content": "<p>{{name}}，您好！</p><p><br></p><p>非常高兴地通知您，经过我们的综合评估，您已成功通过面试！我们诚挚地邀请您加入我们的团队。</p><p><br></p><p><b>录用详情：</b></p><ul><li>职位名称：[请填写职位名称]</li><li>入职日期：[请填写入职日期]</li><li>工作地点：[请填写工作地址]</li><li>薪资待遇：[请填写薪资信息]</li></ul><p><br></p><p><b>入职需准备：</b></p><ul><li>身份证原件及复印件</li><li>学历证书原件及复印件</li><li>离职证明（如有）</li><li>一寸照片若干</li></ul><p><br></p><p>请在收到本邮件后3个工作日内回复确认是否接受该录用。如有任何疑问，欢迎随时联系我们。</p><p><br></p><p>期待您的加入！</p><p><br></p><p>祝好，</p><p>[您的姓名]</p><p>[公司名称] 人力资源部</p><p>[联系电话]</p>"
+    },
+    "rejection": {
+      "name": "婉拒通知",
+      "subject": "【感谢信】关于您的求职申请 - XX公司",
+      "content": "<p>{{name}}，您好！</p><p><br></p><p>非常感谢您对我司职位的关注，以及您在面试过程中展现出的热情和专业素养。</p><p><br></p><p>经过慎重考虑，我们遗憾地通知您，目前这个职位可能不太适合您的背景和发展方向。这个决定绝非对您能力的否定，而是基于岗位匹配度的综合考量。</p><p><br></p><p>我们会将您的简历保留在人才库中，如有其他合适的机会，将第一时间与您联系。</p><p><br></p><p>再次感谢您的时间和兴趣，祝您在未来的职业发展道路上一切顺利！</p><p><br></p><p>祝好，</p><p>[您的姓名]</p><p>[公司名称] 人力资源部</p>"
+    }
+  },
+  "emailConfig": {
+    "title": "邮箱配置",
+    "smtpServer": "SMTP 服务器",
+    "smtpServerPlaceholder": "如: smtp.gmail.com",
+    "smtpPort": "端口",
+    "smtpPortPlaceholder": "如: 587",
+    "email": "发件人邮箱",
+    "emailPlaceholder": "your-email@example.com",
+    "password": "密码/授权码",
+    "passwordPlaceholder": "输入密码或授权码",
+    "senderName": "发件人名称",
+    "senderNamePlaceholder": "显示名称（选填）",
+    "save": "保存配置",
+    "cancel": "取消",
+    "saved": "配置已保存",
+    "testConnection": "测试连接",
+    "testing": "测试中...",
+    "testSuccess": "连接成功",
+    "testFailed": "连接失败",
+    "config": "配置",
+    "configured": "已配置",
+    "notConfigured": "未配置"
+  },
+  "editor": {
+    "placeholder": "开始编写邮件内容...",
+    "bold": "粗体",
+    "italic": "斜体",
+    "underline": "下划线",
+    "strikethrough": "删除线",
+    "alignLeft": "左对齐",
+    "alignCenter": "居中对齐",
+    "alignRight": "右对齐",
+    "link": "插入链接",
+    "unorderedList": "无序列表",
+    "orderedList": "有序列表"
+  },
+  "sponsor": {
+    "officialDocs": "官方群",
+    "viewDocs": "加入官方群"
+  },
+  "errors": {
+    "getRowData": "获取行数据时出错",
+    "getEmailField": "获取邮箱字段失败",
+    "getFieldName": "获取字段名称时出错",
+    "getRecordIds": "获取记录ID失败",
+    "noSelectedRow": "未选择数据行",
+    "sendEmailFailed": "发送邮件失败",
+    "invalidEmail": "无效的邮箱地址",
+    "configSaveFailed": "保存配置失败"
+  }
+}

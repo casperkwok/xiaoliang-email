@@ -1,0 +1,115 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "unknownError": "不明なエラーが発生しました",
+    "noEmail": "現在の行にメールフィールドがありません",
+    "selectRow": "データ行を選択してください",
+    "loadingError": "データの読み込み中にエラーが発生しました",
+    "selectRowPlaceholder": "データ行を選択してください"
+  },
+  "navbar": {
+    "to": "宛先",
+    "selectEmail": "メールアドレスのある行を選択してください",
+    "row": "行",
+    "prevRecord": "前のレコード",
+    "nextRecord": "次のレコード"
+  },
+  "email": {
+    "subject": "件名",
+    "subjectPlaceholder": "メールの件名を入力",
+    "contentPlaceholder": "メール本文をここに入力...",
+    "send": "メールを送信",
+    "sending": "送信中...",
+    "sent": "送信済み",
+    "failed": "送信失敗",
+    "noRecipient": "まず受信者を選択してください",
+    "noSubject": "メールの件名を入力してください",
+    "noContent": "メールの内容を入力してください",
+    "configRequired": "まずメール設定を行ってください",
+    "sendSuccess": "メールが正常に送信されました",
+    "sendFailed": "メールの送信に失敗しました",
+    "template": "テンプレート",
+    "selectTemplate": "テンプレートを選択",
+    "customTemplate": "カスタム",
+    "templateCustomized": "カスタマイズ済み",
+    "resetTemplate": "デフォルトテンプレートにリセット",
+    "newCustomTemplate": "新しいカスタムテンプレート",
+    "saveCustomTemplate": "テンプレートを保存",
+    "templateName": "テンプレート名",
+    "templateNamePlaceholder": "テンプレート名を入力",
+    "templateSaved": "テンプレートが保存されました",
+    "templateSaveFailed": "保存に失敗しました",
+    "deleteTemplate": "テンプレートを削除",
+    "confirmDeleteTemplate": "このテンプレートを削除してもよろしいですか？",
+    "noCustomTemplates": "カスタムテンプレートがありません",
+    "createFirstTemplate": "最初のカスタムテンプレートを作成"
+  },
+  "templates": {
+    "interview": {
+      "name": "面接案内",
+      "subject": "【面接のご案内】会社名 - ポジション",
+      "content": "<p>{{name}}様</p><p><br></p><p>この度は弊社にご興味をお持ちいただき、誠にありがとうございます。履歴書を拝見し、ご経験とスキルが弊社の募集ポジションに非常にマッチしていると判断いたしました。つきましては、面接のご案内をさせていただきます。</p><p><br></p><p><b>面接詳細：</b></p><ul><li>ポジション：[ポジション名]</li><li>日時：[日付と時間]</li><li>場所：[住所/オンライン会議リンク]</li><li>形式：[対面/オンライン面接]</li><li>面接官：[面接官名と役職]</li></ul><p><br></p><p><b>ご準備いただくもの：</b></p><ul><li>身分証明書</li><li>ポートフォリオまたはプロジェクト資料（該当する場合）</li><li>会社とポジションについてのご質問</li></ul><p><br></p><p>ご出席を確認するため、このメールにご返信ください。日程の変更が必要な場合は、事前にご連絡ください。</p><p><br></p><p>お会いできることを楽しみにしております。</p><p><br></p><p>敬具</p><p>[お名前]</p><p>[会社名] 人事部</p><p>[連絡先]</p>"
+    },
+    "offer": {
+      "name": "内定通知",
+      "subject": "【内定通知】おめでとうございます - 会社名",
+      "content": "<p>{{name}}様</p><p><br></p><p>この度は、弊社の採用選考にご参加いただき、誠にありがとうございました。厳正な審査の結果、貴殿を採用内定者として決定いたしましたことをお知らせいたします。</p><p><br></p><p><b>内定詳細：</b></p><ul><li>ポジション：[ポジション名]</li><li>入社日：[入社日]</li><li>勤務地：[勤務地住所]</li><li>給与：[給与情報]</li></ul><p><br></p><p><b>入社時必要書類：</b></p><ul><li>身分証明書原本とコピー</li><li>学位証明書原本とコピー</li><li>退職証明書（該当する場合）</li><li>証明写真</li></ul><p><br></p><p>本メール受領後3営業日以内に、内定承諾のご連絡をお願いいたします。ご不明な点がございましたら、お気軽にお問い合わせください。</p><p><br></p><p>ご入社を心よりお待ちしております。</p><p><br></p><p>敬具</p><p>[お名前]</p><p>[会社名] 人事部</p><p>[連絡先]</p>"
+    },
+    "rejection": {
+      "name": "不採用通知",
+      "subject": "【選考結果のご連絡】ご応募ありがとうございました - 会社名",
+      "content": "<p>{{name}}様</p><p><br></p><p>この度は弊社の求人にご応募いただき、また面接にお越しいただき、誠にありがとうございました。</p><p><br></p><p>慎重に検討いたしました結果、誠に残念ながら、今回はご期待に沿えない結果となりました。これは決して貴殿の能力を否定するものではなく、ポジションとの適合性を総合的に判断した結果でございます。</p><p><br></p><p>貴殿の履歴書は人材データベースに保管させていただき、今後適切な機会がございましたら、改めてご連絡させていただきます。</p><p><br></p><p>改めまして、お時間をいただきありがとうございました。今後のご活躍をお祈り申し上げます。</p><p><br></p><p>敬具</p><p>[お名前]</p><p>[会社名] 人事部</p>"
+    }
+  },
+  "emailConfig": {
+    "title": "メール設定",
+    "smtpServer": "SMTP サーバー",
+    "smtpServerPlaceholder": "例: smtp.gmail.com",
+    "smtpPort": "ポート",
+    "smtpPortPlaceholder": "例: 587",
+    "email": "送信者メール",
+    "emailPlaceholder": "your-email@example.com",
+    "password": "パスワード/アプリパスワード",
+    "passwordPlaceholder": "パスワードまたはアプリパスワードを入力",
+    "senderName": "送信者名",
+    "senderNamePlaceholder": "表示名（任意）",
+    "save": "設定を保存",
+    "cancel": "キャンセル",
+    "saved": "設定が保存されました",
+    "testConnection": "接続テスト",
+    "testing": "テスト中...",
+    "testSuccess": "接続成功",
+    "testFailed": "接続失敗",
+    "config": "設定",
+    "configured": "設定済み",
+    "notConfigured": "未設定"
+  },
+  "editor": {
+    "placeholder": "メール本文を入力...",
+    "bold": "太字",
+    "italic": "斜体",
+    "underline": "下線",
+    "strikethrough": "取り消し線",
+    "alignLeft": "左揃え",
+    "alignCenter": "中央揃え",
+    "alignRight": "右揃え",
+    "link": "リンクを挿入",
+    "unorderedList": "箇条書き",
+    "orderedList": "番号付きリスト"
+  },
+  "sponsor": {
+    "officialDocs": "公式グループ",
+    "viewDocs": "公式グループに参加"
+  },
+  "errors": {
+    "getRowData": "行データの取得中にエラーが発生しました",
+    "getEmailField": "メールフィールドの取得に失敗しました",
+    "getFieldName": "フィールド名の取得中にエラーが発生しました",
+    "getRecordIds": "レコードIDの取得に失敗しました",
+    "noSelectedRow": "行が選択されていません",
+    "sendEmailFailed": "メールの送信に失敗しました",
+    "invalidEmail": "無効なメールアドレスです",
+    "configSaveFailed": "設定の保存に失敗しました"
+  }
+}
